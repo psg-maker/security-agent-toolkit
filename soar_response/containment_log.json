@@ -1,0 +1,42 @@
+[
+  {
+    "action": "계정 잠금",
+    "target": "dami",
+    "after": "잠김",
+    "before": "잠기지 않음",
+    "reason": "퇴사한 계정의 서버 요청",
+    "incident": "INC-001"
+  },
+  {
+    "action": "세션 종료",
+    "target": "dami",
+    "after": "세션 0개",
+    "before": "세션 2개",
+    "reason": "퇴사한 계정의 서버 요청",
+    "incident": "INC-001"
+  },
+  {
+    "action": "계정 잠금",
+    "target": "gaeun",
+    "after": "변경 없음",
+    "before": "변경 없음",
+    "reason": "VIP 계정이라 자동 조치 대상이 아님",
+    "incident": "INC-003"
+  },
+  {
+    "action": "계정 잠금",
+    "target": "junho",
+    "after": "잠김",
+    "before": "잠김",
+    "reason": "이미 잠겨 있어 변경 없음",
+    "incident": "INC-006"
+  },
+  {
+    "action": "세션 종료",
+    "target": "junho",
+    "after": "세션 0개",
+    "before": "세션 1개",
+    "reason": "퇴사 처리 확인",
+    "incident": "INC-006"
+  }
+]
